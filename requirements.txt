@@ -1,0 +1,6 @@
+pandas
+yfinance
+plotly
+openpyxl
+streamlit
+lxml
